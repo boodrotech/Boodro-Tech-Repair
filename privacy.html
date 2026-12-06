@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repair Tracker Privacy Policy | Boodro Tech Repair</title>
+  <meta name="description" content="How Boodro Repair Contacts and the Boodro Repair Tracker access, use, store, and protect Google contact information.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { font-family: system-ui, sans-serif; }
+    .privacy-wrap { max-width: 860px; margin: auto; padding: 32px 20px 64px; }
+    .privacy-header { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+    .privacy-header img { width: 56px; height: auto; }
+    .privacy-wrap h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.15; margin: 12px 0; }
+    .privacy-wrap h2 { font-size: 1.3rem; margin-top: 32px; color: var(--neon); }
+    .privacy-wrap p, .privacy-wrap li { line-height: 1.75; color: var(--muted); }
+    .privacy-wrap a { color: var(--neon); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .privacy-wrap a:focus-visible { outline: 2px solid var(--neon); outline-offset: 4px; }
+    .privacy-summary { border: 1px solid var(--line); border-radius: 16px; padding: 20px; background: var(--panel); }
+  </style>
+</head>
+<body>
+  <main class="privacy-wrap">
+    <header class="privacy-header">
+      <img src="alien-head-logo.png" alt="" width="56">
+      <a href="index.html">Boodro Tech Repair — Back to home</a>
+    </header>
+    <p class="eyebrow">Boodro Tech Repair LLC</p>
+    <h1>Repair Tracker Privacy Policy</h1>
+    <p>Last updated: December 6, 2026</p>
+    <div class="privacy-summary">
+      <p>This policy covers <strong>Boodro Repair Contacts</strong>, the Google contact-search feature in <strong>Boodro Repair Tracker</strong> (also displayed as Boodro Repair Workbench), operated by Chris Boudreaux at Boodro Tech Repair LLC. It explains how this private repair-management application handles contact and repair information.</p>
+      <p>The Google connection helps the shop owner select a customer and fill in a repair ticket. Customers do not need to connect their own Google accounts to request a repair.</p>
+    </div>
+
+    <h2>Information accessed and collected</h2>
+    <p>When the shop owner authorizes the connection, the application requests read-only access to Google Contacts through the Google People API. Contact searches retrieve matching names, phone numbers, and email addresses. The application does not create, edit, or delete contacts in Google.</p>
+    <p>When a selected contact is saved in a repair ticket, its contact details are stored with that ticket. The tracker also stores information entered for the repair, such as device details, serial numbers, repair notes, photos, status, charges, and payment status.</p>
+
+    <h2>How information is used</h2>
+    <p>Contact details are used to identify customers, fill repair tickets, communicate about service, and maintain repair and warranty history. Google contact information is not used for advertising, sold to data brokers, or used to train artificial-intelligence models.</p>
+
+    <h2>Where information is stored and who can access it</h2>
+    <p>Repair records and photos are stored on the shop's Windows computer. Saved repair records may also be included in backups made by the shop. Search results are displayed in the signed-in tracker session; the contact-search feature does not copy the entire Google address book into the repair database. A selected contact is stored in a ticket when that repair is saved.</p>
+    <p>Google authorization credentials are stored on the Windows computer and protected with Windows account encryption. They are not sent to the phone's browser. Google handles account sign-in; the tracker does not collect the Google account password.</p>
+    <p>Access to the tracker requires the shop's login. Remote access uses the shop's private Tailscale connection and HTTPS. Public website visitors cannot search the shop's contacts or view repair records. These safeguards reduce risk, but no system can guarantee absolute security.</p>
+
+    <h2>Sharing and service providers</h2>
+    <p>Search requests are sent to Google to retrieve matching contacts, and results are delivered through the private tracker to the authorized operator's browser. Google and Tailscale provide the account/API and remote-connectivity services used by this feature. Contact and repair information is not published in this website's GitHub repository.</p>
+    <p>Google-derived contact information is shared only as needed to provide the requested repair-management features with authorization, address security issues, or meet applicable legal requirements. It is not shared for advertising, resale, or unrelated profiling.</p>
+    <p>Boodro Repair Contacts follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, when using or transferring information received from Google APIs.</p>
+
+    <h2>Retention, correction, and deletion</h2>
+    <p>The tracker does not automatically expire saved repair records. The shop retains them for ongoing service, repair history, warranty support, and necessary business recordkeeping. Contact the shop using the details below to request access, correction, or deletion of your information. We may need to verify your identity and retain information needed for legal obligations or an unresolved service matter. Copies in existing backups may remain until those backups are replaced or removed.</p>
+
+    <h2>Disconnecting Google</h2>
+    <p>The Google account owner can revoke access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. The owner can also remove the saved Google connection from the tracker computer. Revoking access stops future authorized Google searches; it does not automatically delete details already saved in repair tickets or backups. Contact the shop for deletion of retained records.</p>
+
+    <h2>This public policy page</h2>
+    <p>This page is publicly accessible and does not require a Google or tracker login. It does not load the contact-search feature. The website hosting provider may process technical request information, such as IP addresses, to deliver the page. This policy specifically describes the repair tracker and its Google contact integration.</p>
+
+    <h2>Questions and requests</h2>
+    <p>Contact Chris Boudreaux, Boodro Tech Repair LLC:<br>
+      Email: <a href="mailto:boodro@boodrotechrepair.com">boodro@boodrotechrepair.com</a><br>
+      Phone: <a href="tel:3373260664">337-326-0664</a>
+    </p>
+    <h2>Changes to this policy</h2>
+    <p>Changes will be posted on this page with an updated date. If the application's use of Google information changes materially, we will update the disclosures and request any necessary consent before that new use.</p>
+  </main>
+</body>
+</html>
