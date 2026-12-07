@@ -1,0 +1,24 @@
+.ba-secret{position:fixed;z-index:5;display:block;min-width:0;min-height:0;padding:0;border:0;border-radius:45%;background:transparent!important;cursor:pointer;box-shadow:none;margin:0;touch-action:manipulation}
+.ba-secret:focus-visible{outline:2px dashed #7dff63;outline-offset:4px}
+.ba-secret[hidden]{display:none!important}
+#ba-arcade{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(680px,96vw);height:auto;max-width:96vw;max-height:96dvh;padding:0;overflow:auto;color:#eafff4;background:#07131e;border:1px solid #39785a;border-radius:20px;box-shadow:0 24px 100px #000b;font:15px/1.5 system-ui,sans-serif;text-align:left}
+#ba-arcade::backdrop{background:#020812e8;backdrop-filter:blur(8px)}
+#ba-arcade *{box-sizing:border-box}
+#ba-arcade .ba-top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;gap:12px;border-bottom:1px solid #264332}
+#ba-arcade .ba-kicker{margin:0;color:#9cff83;font-size:10px;font-weight:800;letter-spacing:3px}
+#ba-arcade h2{margin:2px 0 0;font:800 clamp(18px,4vw,25px)/1.2 system-ui,sans-serif;letter-spacing:-.5px}
+#ba-arcade button{font:700 14px/1.3 system-ui,sans-serif;border:1px solid #41624e;border-radius:9px;padding:10px 14px;background:#102b25;color:#eafff4;cursor:pointer;min-height:42px;touch-action:manipulation}
+#ba-arcade button:hover{background:#214836}
+#ba-arcade button:focus-visible,#ba-arcade canvas:focus-visible{outline:2px solid #a2ff79;outline-offset:2px}
+#ba-arcade button:disabled{opacity:.5;cursor:default}
+#ba-arcade .ba-close{font-size:22px;padding:4px 13px}
+#ba-arcade .ba-hud{display:flex;justify-content:space-between;gap:10px;padding:10px 20px;background:#0c1d27;font-size:12px;color:#afc7bd;font-variant-numeric:tabular-nums}
+#ba-arcade .ba-hud strong{display:block;color:#f2fff5;font-size:20px}
+#ba-arcade canvas{display:block;width:100%;height:min(53dvh,500px);background:#050c18;touch-action:none;outline-offset:-3px}
+#ba-arcade .ba-bottom{padding:13px 20px 18px}
+#ba-arcade .ba-status{margin:0 0 10px;color:#bad6c7;font-size:13px;min-height:20px}
+#ba-arcade .ba-actions{display:flex;gap:9px;flex-wrap:wrap}
+#ba-arcade .ba-start{background:linear-gradient(120deg,#abff59,#39eeab);color:#052017;border:0;flex:1}
+#ba-arcade .ba-help{margin:9px 0 0;color:#86a89b;font-size:11px}
+@media(max-height:550px){#ba-arcade canvas{height:40dvh}#ba-arcade .ba-top{padding:8px 16px}#ba-arcade .ba-help{display:none}}
+@media(prefers-reduced-motion:reduce){#ba-arcade::backdrop{backdrop-filter:none}}
